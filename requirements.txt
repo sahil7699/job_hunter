@@ -1,0 +1,13 @@
+requests==2.31.0
+beautifulsoup4==4.12.3
+python-dotenv==1.0.1
+
+# PDF resume reading
+pdfplumber==0.11.0
+pypdf==4.2.0
+
+# Scheduling (only needed for run_scheduler.py)
+schedule==1.2.1
+
+# WhatsApp via Twilio (optional)
+# twilio==9.2.3
